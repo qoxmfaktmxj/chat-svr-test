@@ -2,3 +2,4 @@
 .gradle-tmp/
 build/
 out/
+.chat-run.log
