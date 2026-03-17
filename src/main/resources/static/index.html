@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ktor Chat Server</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="chat-card" aria-label="Chat application">
+            <header class="chat-header">
+                <div>
+                    <p class="eyebrow">Ktor Chat</p>
+                    <h1>Slack-lite team room</h1>
+                </div>
+                <div class="presence">
+                    <span class="presence-dot" id="presence-dot"></span>
+                    <span id="connection-status">Disconnected</span>
+                </div>
+            </header>
+
+            <section class="toolbar" aria-label="Connection options">
+                <label class="field">
+                    <span>Display name</span>
+                    <input id="username-input" type="text" maxlength="20" placeholder="Guest name">
+                </label>
+                <button id="connect-button" type="button" class="secondary-button">Connect</button>
+            </section>
+
+            <section class="message-panel">
+                <ol id="message-list" class="message-list" aria-live="polite"></ol>
+            </section>
+
+            <form id="chat-form" class="composer">
+                <label class="field grow">
+                    <span class="sr-only">Message</span>
+                    <input id="message-input" type="text" maxlength="500" placeholder="Type a message..." autocomplete="off">
+                </label>
+                <button id="send-button" type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+</body>
+</html>
