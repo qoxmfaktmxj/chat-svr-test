@@ -75,7 +75,8 @@ Open the reported local URL, usually [http://localhost:8080](http://localhost:80
 ### WebSocket Example
 
 ```javascript
-const socket = new WebSocket("ws://localhost:8080/ws/chat?username=Alice");
+const port = "8080"; // change to 8081 if the server fell back to that port
+const socket = new WebSocket(`ws://localhost:${port}/ws/chat?username=Alice`);
 
 socket.addEventListener("message", (event) => {
   console.log(JSON.parse(event.data));
